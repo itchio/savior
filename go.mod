@@ -7,7 +7,7 @@ require (
 	github.com/itchio/dskompress v0.0.0-20190702113811-5e6f499be697
 	github.com/itchio/go-brotli v0.0.0-20261025215007-eae0c1b3416b
 	github.com/itchio/headway v0.0.0-20200301160421-e15721f23905
-	github.com/itchio/httpkit v0.0.0-20261014001543-804157f68bf3
+	github.com/itchio/httpkit v0.0.0-20261209005224-740cf4079914
 	github.com/itchio/kompress v0.0.0-20200301155538-5c2eecce9e51
 	github.com/itchio/ox v0.0.0-20200301160301-4e131878ba64
 	github.com/itchio/randsource v0.0.0-20190703104731-3f6d22f91927
@@ -19,7 +19,6 @@ require (
 	github.com/certifi/gocertifi v0.0.0-20200211180108-c7c1fbc02894 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/detailyang/go-fallocate v0.0.0-20180908115635-432fa640bd2e // indirect
-	github.com/efarrer/iothrottler v0.0.1 // indirect
 	github.com/getlantern/context v0.0.0-20190109183933-c447772a6520 // indirect
 	github.com/getlantern/errors v1.0.1 // indirect
 	github.com/getlantern/golog v0.0.0-20230503153817-8e72de7e0a65 // indirect
@@ -38,8 +37,8 @@ require (
 	go.uber.org/atomic v1.7.0 // indirect
 	go.uber.org/multierr v1.6.0 // indirect
 	go.uber.org/zap v1.19.1 // indirect
-	golang.org/x/net v0.38.0 // indirect
-	golang.org/x/sys v0.31.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
